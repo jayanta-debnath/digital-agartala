@@ -1,0 +1,33 @@
+name: digital_agartala_admin
+description: "All your daily needs, delivered"
+publish_to: 'none'
+version: 1.0.0+2
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  common:
+    path: ../common
+  firebase_ai: ^2.3.0
+  firebase_auth: ^5.7.0
+  firebase_core: ^3.15.2
+  firebase_database: ^11.3.10
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  intl: ^0.20.2
+  mobile_scanner: ^7.2.0
+  synchronized: ^3.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+assets:
+  - assets/images/logo.png
+  - assets/images/banner.png

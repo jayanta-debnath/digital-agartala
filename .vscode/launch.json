@@ -1,0 +1,54 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "digital_agartala",
+            "request": "launch",
+            "type": "dart",
+            "cwd": "digital_agartala",
+            "program": "lib/main.dart"
+        },
+        {
+            "name": "digital_agartala (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "cwd": "digital_agartala",
+            "program": "lib/main.dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "digital_agartala (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "cwd": "digital_agartala",
+            "program": "lib/main.dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "admin",
+            "request": "launch",
+            "type": "dart",
+            "cwd": "digital_agartala_admin",
+            "program": "lib/main.dart"
+        },
+        {
+            "name": "admin (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "cwd": "digital_agartala_admin",
+            "program": "lib/main.dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "admin (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "cwd": "digital_agartala_admin",
+            "program": "lib/main.dart",
+            "flutterMode": "release"
+        }
+    ]
+}
